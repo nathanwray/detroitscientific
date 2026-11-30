@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="Detroit Scientific - Applied curiosity.">
+  <title>Detroit Scientific</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <!-- Montserrat Alternates, Black (900) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&family=Montserrat+Alternates:wght@900&display=swap"
+    rel="stylesheet">
+
+  <style>
+    :root {
+      --background: #000000;
+      --wordmark: #14045c;
+      --outline: #f79b0f;
+      --secondary: #a7a2b8;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      min-height: 100%;
+      margin: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      min-height: 100svh;
+      background: var(--background);
+      color: var(--secondary);
+      font-family: "Arimo", sans-serif;
+      display: flex;
+      flex-direction: column;
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: center;
+      padding: clamp(2rem, 8vw, 8rem);
+    }
+
+    .wordmark {
+      margin: 0;
+      color: var(--wordmark);
+      font-family: "Montserrat Alternates", sans-serif;
+      font-size: clamp(3.2rem, 10.5vw, 9rem);
+      font-weight: 900;
+      line-height: 0.91;
+      text-transform: lowercase;
+      -webkit-text-stroke: 3px var(--outline);
+      paint-order: stroke fill;
+    }
+
+    .wordmark span {
+      display: block;
+    }
+
+    .tagline {
+      margin: 2rem 0 0 0;
+      color: #a7a2b8;
+      font-size: clamp(0.85rem, 1.5vw, 1.15rem);
+      font-weight: 300;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      padding: 1.5rem clamp(2rem, 8vw, 8rem);
+      color: var(--secondary);
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      flex-shrink: 0;
+    }
+
+    footer a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    footer a:hover,
+    footer a:focus-visible {
+      color: var(--outline);
+    }
+
+    @media (max-width: 520px) {
+      main {
+        padding: 2rem 1.5rem;
+      }
+
+      .wordmark {
+        font-size: clamp(3rem, 13vw, 5rem);
+        -webkit-text-stroke-width: 2px;
+      }
+
+      footer {
+        padding: 1.25rem 1.5rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <h1 class="wordmark" aria-label="Detroit Scientific">
+      <span>detroit</span>
+      <span>scientific</span>
+    </h1>
+    <p class="tagline">Applied curiosity.</p>
+  </main>
+
+  <footer>
+    <span>Michigan, USA</span>
+    <a href="mailto:signal@detroitscientific.com">Contact</a>
+    <span>© <span id="year">2027</span> Detroit Scientific LLC</span>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+
+</html>
